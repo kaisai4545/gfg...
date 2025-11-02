@@ -1,0 +1,149 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  font-family: -apple-system, "Helvetica Neue", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Arial, sans-serif;
+  background: #ffffff;
+  color: #111;
+  display: flex; 
+  flex-direction: column; 
+}
+
+/* 🌟 「日本語」表示のスタイル 🌟 */
+.lang-selector {
+  width: 100%;
+  text-align: center;
+  padding: 12px 0; 
+  color: #8e8e8e;
+  font-size: 14px; 
+}
+.lang-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* モバイル画像に合わせて画面の端の余白を制御 */
+  padding: 0 0 40px 0; 
+  flex-grow: 1; 
+}
+.top-space { 
+    display: none; 
+}
+
+/* 🌟 ロゴのサイズと位置をモバイル画像に合わせる 🌟 */
+.logo { 
+  width: 90px; 
+  margin-bottom: 30px; 
+  margin-top: 30px; 
+}
+
+/* フォーム全体を囲む枠線はモバイル画像にないため、削除 */
+.form {
+  width: 100%;
+  max-width: 480px; 
+  padding: 0 16px; /* 左右のpaddingで幅を制御 (iPhone画面を想定) */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 🌟 入力フィールドのスタイルをモバイル画像に合わせる 🌟 */
+.input {
+  width: 100%;
+  height: 44px; /* 高さを調整 */
+  padding: 0 16px; 
+  margin: 5px 0; 
+  border-radius: 8px; /* 角丸を調整 */
+  border: 1px solid #dbdbdb; /* 非常に薄いグレーの「縁取り」 */
+  font-size: 14px; 
+  outline: none;
+  background: #ffffff; /* 背景色を白に */
+}
+.input:focus {
+  border-color: #dbdbdb;
+  box-shadow: none;
+}
+
+.btn {
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+}
+/* 🌟 ログインボタンのスタイルをモバイル画像に合わせる 🌟 */
+.btn-primary {
+  width: 100%;
+  max-width: 100%;
+  background: #0095f6;
+  color: white;
+  margin-top: 10px;
+  height: 44px; 
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px; 
+}
+
+/* 🌟 パスワードを忘れた場合のリンク 🌟 */
+.helper {
+  margin-top: 20px; 
+  font-size: 13px; 
+  color: #00376b; 
+  text-align: center;
+}
+.helper a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 🌟 アカウント作成ボタンのコンテナ 🌟 */
+.create-box {
+  width: 100%;
+  max-width: 480px;
+  margin-top: 100px; /* 大きなスペースを確保 */
+  display: flex;
+  justify-content: center;
+  padding: 0 16px; /* フォームと同じ左右のpadding */
+}
+
+/* 🌟 新しいアカウントを作成ボタンのスタイルをモバイル画像に合わせる 🌟 */
+.btn-outline {
+  width: 100%; 
+  max-width: 100%;
+  height: 44px; 
+  background: #ffffff;
+  border: 1px solid #dbdbdb; /* 薄いグレーの枠線 */
+  color: #0095f6; 
+  border-radius: 8px; 
+  font-size: 14px;
+}
+
+/* 🌟 フッターの調整 🌟 */
+.footer {
+  margin-top: 60px; /* 大きなスペースを確保 */
+  padding: 0 16px;
+  width: 100%;
+  text-align: center;
+}
+.brand {
+  font-weight: 600; 
+  color: #262626; 
+  font-size: 12px;
+}
+
+/* 必須のアクセシビリティ用クラス */
+.sr-only {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+/* モバイル画像に合わせるため、PC用のメディアクエリはすべて削除しました。 */
